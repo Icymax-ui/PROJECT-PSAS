@@ -1,0 +1,1 @@
+console.log("Website AutoFix Garage berhasil dijalankan!");
